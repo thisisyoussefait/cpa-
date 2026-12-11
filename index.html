@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #10172b, #25205a);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #c5c8e8;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 2px solid #5550a5;
+}
+
+.gallery img:first-child {
+    grid-column: span 2;
+    height: 190px;
+}
+
+.form-box {
+    background: rgba(255,255,255,0.08);
+    padding: 25px;
+    border-radius: 18px;
+    border: 1px solid rgba(255,255,255,0.15);
+}
+
+input {
+    width: 100%;
+    padding: 16px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 10px;
+    background: #6555ff;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #8175ff;
+    transform: translateY(-2px);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Welcome!</h1>
+    <p class="subtitle">Enter your name to continue</p>
+
+    <div class="gallery">
+
+        <img src="14270.jpg" alt="Image 1">
+
+        <img src="27590.jpg" alt="Image 2">
+
+        <img src="28124.jpg" alt="Image 3">
+
+    </div>
+
+    <div class="form-box">
+
+        <input
+            type="text"
+            id="firstName"
+            placeholder="Enter your first name"
+            required
+        >
+
+        <button onclick="continuePage()">
+            Continue →
+        </button>
+
+    </div>
+
+</div>
+
+<script>
+function continuePage() {
+    const name = document.getElementById("firstName").value.trim();
+
+    if (name === "") {
+        alert("Please enter your first name!");
+        return;
+    }
+
+    // Add your destination URL here
+    window.location.href = "https://trckapp.org/cl/i/27ov8l";
+}
+</script>
+
+</body>
+</html>
